@@ -37,10 +37,6 @@ Array.prototype.difference = function (that, prop) {
 Array.prototype.complement = function (that, prop) {
     return this.union(that, prop).difference(this.intersect(that, prop), prop);
 };
-Array.prototype.complement = function (that, prop) {
-    const intersect = this.intersect(that, prop);
-    return this.union(that, prop).difference(intersect, prop);
-};
 String.prototype.isEmpty = function () {
     return !isNull(this) && this.length === 0;
 };
