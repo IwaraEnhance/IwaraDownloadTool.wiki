@@ -1,3 +1,6 @@
+<details>
+  <summary>Aria2 下载 及 Browser下载的配置</summary>
+
 ## 使用 Aria2 下载 (推荐)
 可以参考该博客进行配置 [Windows系统下快速安装、配置Aria2，及图形界面配置、度盘、B站视频下载](https://blog.csdn.net/hjg719/article/details/110259359)
 
@@ -8,4 +11,5 @@
 
 然后在 下载Beta->下载模式 中切换到 浏览器API (建议在使用完后改回去, 可能被恶意脚本利用)
 ![image](https://github.com/user-attachments/assets/84d7d6ab-72e8-429a-a412-d0bd456acd82)
+</details>
 
