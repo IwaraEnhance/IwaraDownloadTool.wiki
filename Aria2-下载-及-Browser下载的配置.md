@@ -1,5 +1,11 @@
 ## 使用 Aria2 下载 (推荐)
-可以参考该博客进行配置 [Windows系统下快速安装、配置Aria2，及图形界面配置、度盘、B站视频下载](https://blog.csdn.net/hjg719/article/details/110259359)
+
+推荐新手使用[Motrix](https://github.com/agalwood/Motrix)
+
+也可以参考该博客进行配置 [Windows系统下快速安装、配置Aria2，及图形界面配置、度盘、B站视频下载](https://blog.csdn.net/hjg719/article/details/110259359)
+
+或者使用Docker管理Aria2
+[Aria2-Pro-Docker](https://github.com/P3TERX/Aria2-Pro-Docker)
 
 ## 配置Browser下载(不推荐)
 会提示需要开放浏览器的API下载权限.
