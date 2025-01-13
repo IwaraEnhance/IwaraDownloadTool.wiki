@@ -1,6 +1,4 @@
-# IwaraDownloadTool Wiki
-
-欢迎使用 IwaraDownloadTool 项目 Wiki！
+# 欢迎来到 IwaraDownloadTool 项目 Wiki！
 
 ## 项目声明
 
