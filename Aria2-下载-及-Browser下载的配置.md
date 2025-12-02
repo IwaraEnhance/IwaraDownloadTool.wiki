@@ -7,7 +7,11 @@
 或者使用Docker管理Aria2
 [Aria2-Pro-Docker](https://github.com/P3TERX/Aria2-Pro-Docker)
 
-## 配置Browser下载(不推荐)
+## 使用 [iwaradl](https://github.com/Izumiko/iwaradl) 进行下载
+
+待接入
+
+## 配置Browser下载
 会提示需要开放浏览器的API下载权限.
 以Tampermonkey为例, 管理面板->设置, 在通用->配置模式中切换到高级模式
 ![image](https://github.com/user-attachments/assets/0172cd4d-8a77-4800-a507-d049559406db)
