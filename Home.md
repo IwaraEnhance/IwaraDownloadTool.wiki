@@ -1,3 +1,5 @@
+[EN](https://github.com/dawn-lc/IwaraDownloadTool/wiki/Home%E2%80%90EN)
+
 # 欢迎来到 IwaraDownloadTool 项目 Wiki！
 
 **IwaraDownloadTool** 是一个 **用户脚本（UserScript）** ，旨在增强 [Iwara](https://www.iwara.tv) 的使用体验。
