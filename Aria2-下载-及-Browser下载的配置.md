@@ -9,7 +9,7 @@
 
 ## 使用 [iwaradl](https://github.com/Izumiko/iwaradl) 进行下载
 
-待接入
+根据 [iwaradl](https://github.com/Izumiko/iwaradl) 使用教程配置完成API后启动 iwaradl 并在后台运行，回到脚本设置，修改下载模式为iwaradl，填写密钥，点击确定。
 
 ## 配置Browser下载
 会提示需要开放浏览器的API下载权限.
