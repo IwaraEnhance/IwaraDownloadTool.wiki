@@ -12,8 +12,8 @@
 * Custom save location and file name <sup>*Custom save location is only supported when using Aria2. Other download modes support custom file names only.*</sup>
 * Automatically follow selected video creators <sup>*Disabled by default and must be enabled manually.*</sup>
 * Automatically like/favorite selected videos <sup>*Disabled by default and must be enabled manually.*</sup>
-* Force display of unlisted and private videos <sup>*Disabled by default. Requires following the creator.*</sup>
-* Support downloading private videos <sup>*Requires using an account that is already friends with the creator.*</sup>
+* Force display of unlisted and private videos <sup>*Disabled by default. Requires following the creator.*</sup>* Filters out unlisted and private videos on the subscriptions page <sup>*Disabled by default, mutually exclusive with forced display</sup>
+* Aria2 task auto-tracking: automatically takes over existing tasks and restarts slow ones* Support downloading private videos <sup>*Requires using an account that is already friends with the creator.*</sup>
 * Support downloading hidden videos <sup>*Requires knowing the video ID.*</sup>
 
 ---
