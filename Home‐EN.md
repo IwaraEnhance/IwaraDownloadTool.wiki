@@ -44,4 +44,4 @@
 
 ---
 
-For usage help, feature suggestions, or bug reports, please visit the project’s [issue](https://github.com/dawn-lc/IwaraDownloadTool/issues) page on GitHub for discussion and feedback.
+For usage help, feature suggestions, or bug reports, please visit the project’s [issue](https://github.com/IwaraEnhance/IwaraDownloadTool/issues) page on GitHub for discussion and feedback.

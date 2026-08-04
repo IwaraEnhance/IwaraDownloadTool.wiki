@@ -1,4 +1,4 @@
-[EN](https://github.com/dawn-lc/IwaraDownloadTool/wiki/Home%E2%80%90EN)
+[EN](https://github.com/IwaraEnhance/IwaraDownloadTool/wiki/Home%E2%80%90EN)
 
 # 欢迎来到 IwaraDownloadTool 项目 Wiki！
 
@@ -46,4 +46,4 @@
 
 ---
 
-如需使用帮助、功能建议或提交 Bug，欢迎前往项目 [Issue](https://github.com/dawn-lc/IwaraDownloadTool/issues) 区进行反馈与讨论！
+如需使用帮助、功能建议或提交 Bug，欢迎前往项目 [Issue](https://github.com/IwaraEnhance/IwaraDownloadTool/issues) 区进行反馈与讨论！
