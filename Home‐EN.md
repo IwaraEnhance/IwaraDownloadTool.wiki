@@ -1,3 +1,5 @@
+[中文](https://github.com/IwaraEnhance/IwaraDownloadTool/wiki/Home) | [日本語](https://github.com/IwaraEnhance/IwaraDownloadTool/wiki/Home%E2%80%90JA)
+
 # Welcome to the IwaraDownloadTool Project Wiki!
 
 **IwaraDownloadTool** is a **UserScript** designed to enhance the experience on [Iwara](https://www.iwara.tv).

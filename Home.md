@@ -1,4 +1,4 @@
-[EN](https://github.com/IwaraEnhance/IwaraDownloadTool/wiki/Home%E2%80%90EN)
+[EN](https://github.com/IwaraEnhance/IwaraDownloadTool/wiki/Home%E2%80%90EN) | [日本語](https://github.com/IwaraEnhance/IwaraDownloadTool/wiki/Home%E2%80%90JA)
 
 # 欢迎来到 IwaraDownloadTool 项目 Wiki！
 
